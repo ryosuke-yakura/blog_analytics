@@ -1,0 +1,30 @@
+# === 基本ツール類 ===
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+
+# === モデル・機械学習 ===
+scikit-learn>=1.4.0
+
+# upliftモデリング用
+scikit-uplift>=0.5.0
+
+# 因果推論 / upliftの別アプローチ（オプションだが入れておくと便利）
+causalml>=0.15.0
+
+# 勾配ブースティング系（リスク予測・uplift両方で使用可能）
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# === 可視化 ===
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# === 開発・ノートブック環境 ===
+jupyterlab>=4.1.0
+ipykernel>=6.29.0
+tqdm>=4.66.0
+
+# === データ取得・ユーティリティ（必要なら） ===
+requests>=2.32.0
+pyyaml>=6.0.0
