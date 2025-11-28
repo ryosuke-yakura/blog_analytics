@@ -4,7 +4,7 @@ pandas>=2.2.0
 scipy>=1.13.0
 
 # === モデル・機械学習 ===
-scikit-learn>=1.4.0
+scikit-learn==1.3.2
 
 # upliftモデリング用
 scikit-uplift>=0.5.0
@@ -28,3 +28,5 @@ tqdm>=4.66.0
 # === データ取得・ユーティリティ（必要なら） ===
 requests>=2.32.0
 pyyaml>=6.0.0
+openml
+pyarrow
